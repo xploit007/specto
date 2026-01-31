@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    727d9880-e573-477c-b4c0-3d617b18e0e1: 88775cf3-f409-f615-8734-cb96baefeefe/a2c7a89a42a4e7cab2f831d454b6a984/Data/top_right.png
+  Assets:
+    - !<FileTexture/727d9880-e573-477c-b4c0-3d617b18e0e1>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 72
+        Height: 71
+  SourceHash: a2c7a89a42a4e7cab2f831d454b6a984
+  FileHash: edc878a953ec34d9fcf1f2f9cba1a3d7
+  NativePackageItems:
+    []

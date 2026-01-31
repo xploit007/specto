@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    bda281e8-fc75-4645-b7a5-17c0742badc1: 9baa5b92-29c6-6e40-327b-a38153e17442/9016e7693d46bf2c8f6a35a737250dd7/Data/buttons_materialParams.png
+  Assets:
+    - !<FileTexture/bda281e8-fc75-4645-b7a5-17c0742badc1>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1024
+        Height: 1024
+  SourceHash: 9016e7693d46bf2c8f6a35a737250dd7
+  FileHash: 20a3694125bc2f7293ca711ce6bdc5e3
+  NativePackageItems:
+    []

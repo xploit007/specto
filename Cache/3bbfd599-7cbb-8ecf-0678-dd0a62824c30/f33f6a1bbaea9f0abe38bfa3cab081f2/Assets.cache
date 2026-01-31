@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    b53dcd8f-f722-46e1-8bda-74f8cfa45879: 3bbfd599-7cbb-8ecf-0678-dd0a62824c30/f33f6a1bbaea9f0abe38bfa3cab081f2/Data/buttons_emmisive.png
+  Assets:
+    - !<FileTexture/b53dcd8f-f722-46e1-8bda-74f8cfa45879>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1024
+        Height: 1024
+  SourceHash: f33f6a1bbaea9f0abe38bfa3cab081f2
+  FileHash: 02ad4fbd550d1dafeec4fe3d7bb4e921
+  NativePackageItems:
+    []

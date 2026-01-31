@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    514ae482-793c-48ac-b9f6-877c1350cb8a: e9fd7c31-9299-e742-716f-038ad12233a8/2034aa3bbff01d09e76a8f3ed7efd328/Data/buttons_base.png
+  Assets:
+    - !<FileTexture/514ae482-793c-48ac-b9f6-877c1350cb8a>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1024
+        Height: 1024
+  SourceHash: 2034aa3bbff01d09e76a8f3ed7efd328
+  FileHash: f8d0c1a830e2b1e0a7e22dda8b9c3030
+  NativePackageItems:
+    []

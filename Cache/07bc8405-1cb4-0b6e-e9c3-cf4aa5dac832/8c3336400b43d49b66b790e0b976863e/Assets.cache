@@ -1,0 +1,17 @@
+- !<AssetCache>
+  AssetFiles:
+    82d6d62d-f308-4b7e-88cd-99f190eb0217: 07bc8405-1cb4-0b6e-e9c3-cf4aa5dac832/8c3336400b43d49b66b790e0b976863e/Data/Button_Holder.mesh
+  Assets:
+    - !<FileMesh/82d6d62d-f308-4b7e-88cd-99f190eb0217>
+      PackagePath: ""
+      Info: !<MeshInfo>
+        Triangles: 236
+        Vertices: 154
+        Blendshapes:
+          []
+        Joints: 0
+        AabbSize: {x: 32.692677, y: 6.391912, z: 32.692677}
+  SourceHash: 8c3336400b43d49b66b790e0b976863e
+  FileHash: d3b268176fadea6e7d77c8e740decf08
+  NativePackageItems:
+    []

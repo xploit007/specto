@@ -1,0 +1,17 @@
+- !<AssetCache>
+  AssetFiles:
+    1c0b1824-188d-4022-8579-940fd6d3f8cf: 1d267d3c-dadf-7033-24c2-73fbc1eb21bd/6a01f153725111089a36731d1b9f8421/Data/Background_Square.mesh
+  Assets:
+    - !<FileMesh/1c0b1824-188d-4022-8579-940fd6d3f8cf>
+      PackagePath: ""
+      Info: !<MeshInfo>
+        Triangles: 204
+        Vertices: 198
+        Blendshapes:
+          []
+        Joints: 0
+        AabbSize: {x: 78.811852, y: 7.424449, z: 78.811852}
+  SourceHash: 6a01f153725111089a36731d1b9f8421
+  FileHash: 7b4bf4cb2271e12bb4fe7dac179c9b86
+  NativePackageItems:
+    []

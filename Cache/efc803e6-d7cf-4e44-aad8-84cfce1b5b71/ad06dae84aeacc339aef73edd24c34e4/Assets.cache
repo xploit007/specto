@@ -1,0 +1,10 @@
+- !<AssetCache>
+  AssetFiles:
+    7b0a9138-50e9-4735-a172-b0d01ab078d3: efc803e6-d7cf-4e44-aad8-84cfce1b5b71/ad06dae84aeacc339aef73edd24c34e4/Data/SUPERBOWL_OVERLAY_GUIDE.md
+  Assets:
+    - !<MarkdownAsset/7b0a9138-50e9-4735-a172-b0d01ab078d3>
+      PackagePath: ""
+  SourceHash: ad06dae84aeacc339aef73edd24c34e4
+  FileHash: 7f498d4624c30160d8984701d306aa99
+  NativePackageItems:
+    []

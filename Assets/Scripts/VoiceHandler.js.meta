@@ -1,0 +1,44 @@
+- !<AssetImportMetadata/4cf0c10b-c1f9-450b-8bb5-85f180f40ae8>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 482a63d7-f24c-47c7-990a-9ccc9aed9654
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 482a63d7-f24c-47c7-990a-9ccc9aed9654
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 7c9919a0-2cef-4555-8511-fb3474618bfd
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/7c9919a0-2cef-4555-8511-fb3474618bfd>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 87062496-72df-4844-8e9e-936fbd0c5937
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    mainScript: false
+    voiceMLComponent: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - voiceMLComponent: !<reference.MLComponent> 00000000-0000-0000-0000-000000000000
+      mainScript: !<RequiredType.ScriptComponent> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}

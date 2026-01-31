@@ -1,0 +1,16 @@
+- !<AssetImportMetadata/42cb2c0a-5914-4d00-9ed6-8a5033a50c32>
+  ImportedAssetIds:
+    RemoteMLAsset: !<reference> fae73df5-9fa7-4a90-8b04-f0bdb8b146eb
+  ImporterName: RemoteMLAssetImporter
+  PrimaryAsset: !<reference> fae73df5-9fa7-4a90-8b04-f0bdb8b146eb
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000

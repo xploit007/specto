@@ -1,0 +1,125 @@
+CollapsedEntities:
+  type: stringset
+  value:
+    size: 119
+    values:
+      - Audio Output - Record.lspkg
+      - Audio Output - Record.lspkg/3D Loading Indicator Resources
+      - Audio Output - Record.lspkg/3D Loading Indicator Resources/Materials
+      - Audio Output - Record.lspkg/3D Loading Indicator Resources/Materials/UI
+      - "Audio Output - Record.lspkg/3D Loading Indicator Resources/Materials/UI/ui_loading [EDIT_ME].mat"
+      - Audio Output - Record.lspkg/3D Loading Indicator Resources/Meshes
+      - Audio Output - Record.lspkg/3D Loading Indicator Resources/Meshes/UI
+      - Audio Output - Record.lspkg/3D Loading Indicator Resources/Meshes/UI/ui_loading_indicator.mesh
+      - Audio Output - Record.lspkg/3D Loading Indicator Resources/Scripts
+      - Audio Output - Record.lspkg/3D Loading Indicator Resources/Scripts/3DLoadingIndicator.js
+      - Audio Output - Record.lspkg/Audio
+      - Audio Output - Record.lspkg/Audio Output - Record__PLACE_IN_SCENE.prefab
+      - Audio Output - Record.lspkg/Audio/Audio From Microphone.micaudio
+      - Audio Output - Record.lspkg/Audio/Audio Output.audioOutput
+      - Audio Output - Record.lspkg/Device Camera Texture.deviceCameraTexture
+      - Audio Output - Record.lspkg/Fonts
+      - Audio Output - Record.lspkg/Fonts/CabinCondensed-Bold.ttf
+      - Audio Output - Record.lspkg/Fonts/FiraSansExtraCondensed-Bold.ttf
+      - Audio Output - Record.lspkg/Materials
+      - Audio Output - Record.lspkg/Materials/Audio Frame Instanced.mat
+      - Audio Output - Record.lspkg/Materials/Button Material.mat
+      - Audio Output - Record.lspkg/Materials/Button.mat
+      - Audio Output - Record.lspkg/Materials/Green.mat
+      - Audio Output - Record.lspkg/Materials/Play.mat
+      - Audio Output - Record.lspkg/Materials/Red.mat
+      - Audio Output - Record.lspkg/Materials/Touch Material.mat
+      - Audio Output - Record.lspkg/Materials/White.mat
+      - Audio Output - Record.lspkg/Meshes
+      - Audio Output - Record.lspkg/Meshes/Modules
+      - Audio Output - Record.lspkg/Meshes/Modules/Box.mesh
+      - Audio Output - Record.lspkg/Meshes/Modules/Meshes
+      - Audio Output - Record.lspkg/Meshes/Modules/Meshes/Background_Rectangle.mesh
+      - Audio Output - Record.lspkg/Meshes/Modules/Meshes/Background_Square.mesh
+      - Audio Output - Record.lspkg/Meshes/Modules/Meshes/Button_Holder.mesh
+      - Audio Output - Record.lspkg/Meshes/Modules/Meshes/Button_Normal.mesh
+      - Audio Output - Record.lspkg/Meshes/Modules/Meshes/Button_Pressed.mesh
+      - Audio Output - Record.lspkg/Scripts
+      - Audio Output - Record.lspkg/Scripts/Audio Helpers
+      - Audio Output - Record.lspkg/Scripts/Audio Helpers/AudioHelpers.js
+      - Audio Output - Record.lspkg/Scripts/Audio Helpers/AudioOutput.js
+      - Audio Output - Record.lspkg/Scripts/Helpers
+      - Audio Output - Record.lspkg/Scripts/Helpers/AudioFrameToTexture.js
+      - Audio Output - Record.lspkg/Scripts/Helpers/Behavior.lsc
+      - Audio Output - Record.lspkg/Scripts/Helpers/EnableInEditorOnly.js
+      - Audio Output - Record.lspkg/Scripts/RecordMicrophoneExample.js
+      - Audio Output - Record.lspkg/Shaders
+      - Audio Output - Record.lspkg/Shaders/Audio Frame Instanced.ss_graph
+      - Audio Output - Record.lspkg/Shaders/Button Material.ss_graph
+      - Audio Output - Record.lspkg/Shaders/Button.ss_graph
+      - Audio Output - Record.lspkg/Shaders/Color.ss_graph
+      - Audio Output - Record.lspkg/Shaders/Loading.ss_graph
+      - Audio Output - Record.lspkg/Shaders/SpriteGraphPreset.ss_graph
+      - Audio Output - Record.lspkg/Shaders/Touch Material.ss_graph
+      - Audio Output - Record.lspkg/Textures
+      - "Audio Output - Record.lspkg/Textures/Audio Frame Texture [USE ME].proxyTexture"
+      - Audio Output - Record.lspkg/Textures/buttons_base.png
+      - Audio Output - Record.lspkg/Textures/buttons_emmisive.png
+      - Audio Output - Record.lspkg/Textures/buttons_materialParams.png
+      - Audio Output - Record.lspkg/Textures/buttons_normal.png
+      - Audio Output - Record.lspkg/Textures/gradient.png
+      - Audio Output - Record.lspkg/Textures/play.png
+      - Audio Output - Record.lspkg/Textures/white.png
+      - Audio Output - Record.lspkg/package.native
+      - Image.mat
+      - Image.png
+      - Keyword Detection.lspkg
+      - "Keyword Detection.lspkg/Audio [TRY_SWAPPING]"
+      - "Keyword Detection.lspkg/Audio [TRY_SWAPPING]/Microphone Audio.micaudio"
+      - "Keyword Detection.lspkg/Audio [TRY_SWAPPING]/one_two_three_test.mp3"
+      - Keyword Detection.lspkg/Fonts
+      - Keyword Detection.lspkg/Fonts/Jellee-Roman.ttf
+      - Keyword Detection.lspkg/Keyword Detection__PUT_IN_ORTHO_CAM.prefab
+      - "Keyword Detection.lspkg/ML [TRY_SWAPPING]"
+      - "Keyword Detection.lspkg/ML [TRY_SWAPPING]/Labels"
+      - "Keyword Detection.lspkg/ML [TRY_SWAPPING]/Labels/SpeechCommandsLabels.js"
+      - "Keyword Detection.lspkg/ML [TRY_SWAPPING]/Models"
+      - "Keyword Detection.lspkg/ML [TRY_SWAPPING]/Models/speech_commands_35.dnn"
+      - Keyword Detection.lspkg/Materials
+      - Keyword Detection.lspkg/Materials/Bottom Left.mat
+      - Keyword Detection.lspkg/Materials/Bottom Right.mat
+      - Keyword Detection.lspkg/Materials/Bottom.mat
+      - Keyword Detection.lspkg/Materials/Fill.mat
+      - Keyword Detection.lspkg/Materials/Left.mat
+      - Keyword Detection.lspkg/Materials/Right.mat
+      - "Keyword Detection.lspkg/Materials/Spectrogram [EDIT_ME].mat"
+      - Keyword Detection.lspkg/Materials/Top Left.mat
+      - Keyword Detection.lspkg/Materials/Top Right.mat
+      - Keyword Detection.lspkg/Materials/Top.mat
+      - Keyword Detection.lspkg/Scripts
+      - Keyword Detection.lspkg/Scripts/AudioSpectrogram.js
+      - Keyword Detection.lspkg/Scripts/KeywordDetectionController.js
+      - Keyword Detection.lspkg/Shaders
+      - "Keyword Detection.lspkg/Shaders/Spectrogram].ss_graph"
+      - Keyword Detection.lspkg/Shaders/Unlit.ss_graph
+      - Keyword Detection.lspkg/Textures
+      - Keyword Detection.lspkg/Textures/Spectrogram Texture.proxyTexture
+      - Keyword Detection.lspkg/Textures/UI Textures
+      - Keyword Detection.lspkg/Textures/UI Textures/fill.png
+      - Keyword Detection.lspkg/Textures/UI Textures/right.png
+      - Keyword Detection.lspkg/Textures/UI Textures/top.png
+      - Keyword Detection.lspkg/Textures/UI Textures/top_right.png
+      - Keyword Detection.lspkg/package.native
+      - Remote ML Asset.remoteMLAsset
+      - Scene.scene
+      - Scripts/CloudUpload.js
+      - Scripts/FieldViz.js
+      - Scripts/GameOverlay.js
+      - Scripts/InputHandler.js
+      - Scripts/MomentCapture.js
+      - Scripts/SportsUIManager.js
+      - Scripts/VideoCapture.js
+      - Scripts/VoiceHandler.js
+      - Scripts/VoiceMLCapture.js
+      - Scripts/VoiceTrigger.js
+      - Scripts/main.js
+      - Untitled JavaScript 2.js
+      - Untitled JavaScript 3.js
+      - Untitled JavaScript.js
+      - flat.ss_graph
+  options: 4

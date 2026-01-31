@@ -1,0 +1,16 @@
+- !<AssetImportMetadata/baa1b28a-db67-8b54-ec4d-e7dd0129ec0f>
+  ImportedAssetIds:
+    Font: !<reference> ea2a9849-0803-4563-97b7-0ef3864c338e
+  ImporterName: FontImporter
+  PrimaryAsset: !<reference> ea2a9849-0803-4563-97b7-0ef3864c338e
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    AssetLibraryId: BikZoIuX32CR8R02s70XW
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000

@@ -1,0 +1,10 @@
+- !<AssetCache>
+  AssetFiles:
+    ea2a9849-0803-4563-97b7-0ef3864c338e: baa1b28a-db67-8b54-ec4d-e7dd0129ec0f/bc17ff7d86f34a0ac1a5d8a0da34886a/Data/Jellee-Roman.ttf
+  Assets:
+    - !<Font/ea2a9849-0803-4563-97b7-0ef3864c338e>
+      PackagePath: ""
+  SourceHash: bc17ff7d86f34a0ac1a5d8a0da34886a
+  FileHash: 2182b4d0bf6e22dce4f8d944233d5a9a
+  NativePackageItems:
+    []

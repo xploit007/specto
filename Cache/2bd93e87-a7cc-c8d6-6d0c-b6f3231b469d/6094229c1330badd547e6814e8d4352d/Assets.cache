@@ -1,0 +1,17 @@
+- !<AssetCache>
+  AssetFiles:
+    85e71392-0035-40e8-b012-3433f48eaff3: 2bd93e87-a7cc-c8d6-6d0c-b6f3231b469d/6094229c1330badd547e6814e8d4352d/Data/ui_loading_indicator.mesh
+  Assets:
+    - !<FileMesh/85e71392-0035-40e8-b012-3433f48eaff3>
+      PackagePath: ""
+      Info: !<MeshInfo>
+        Triangles: 1536
+        Vertices: 833
+        Blendshapes:
+          []
+        Joints: 0
+        AabbSize: {x: 0.139871, y: 0.022535, z: 0.139871}
+  SourceHash: 6094229c1330badd547e6814e8d4352d
+  FileHash: 081e79c5ff93dd582e40d6b48977658d
+  NativePackageItems:
+    []

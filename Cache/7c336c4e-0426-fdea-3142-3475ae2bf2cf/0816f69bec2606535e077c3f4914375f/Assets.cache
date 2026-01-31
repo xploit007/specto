@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    24808e71-1d06-4c43-bb89-99ea3cf57a93: 7c336c4e-0426-fdea-3142-3475ae2bf2cf/0816f69bec2606535e077c3f4914375f/Data/gradient.png
+  Assets:
+    - !<FileTexture/24808e71-1d06-4c43-bb89-99ea3cf57a93>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1
+        Height: 256
+  SourceHash: 0816f69bec2606535e077c3f4914375f
+  FileHash: edf10a574320c27e7bf3f0c1e6532e75
+  NativePackageItems:
+    []

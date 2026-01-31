@@ -1,0 +1,17 @@
+- !<AssetCache>
+  AssetFiles:
+    11e83e0d-11ef-4b62-9ee6-6fbe3fa0aa36: b726e5be-c889-b3ec-cc96-82de719af3af/fe2a294b5747ca37a297e5ed90854f3c/Data/Button_Pressed.mesh
+  Assets:
+    - !<FileMesh/11e83e0d-11ef-4b62-9ee6-6fbe3fa0aa36>
+      PackagePath: ""
+      Info: !<MeshInfo>
+        Triangles: 876
+        Vertices: 579
+        Blendshapes:
+          []
+        Joints: 0
+        AabbSize: {x: 29.006639, y: 5.989600, z: 29.006639}
+  SourceHash: fe2a294b5747ca37a297e5ed90854f3c
+  FileHash: 129e6afbee93be915852190cd3d5a90e
+  NativePackageItems:
+    []

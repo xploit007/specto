@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    74848be9-3acb-4fc2-9a2b-8af4b1184d43: 193b9f16-0ae4-963f-74d7-b5e6455c6a0b/094676f0c21ea31865b070554a8a8c13/Data/buttons_normal.png
+  Assets:
+    - !<FileTexture/74848be9-3acb-4fc2-9a2b-8af4b1184d43>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1024
+        Height: 1024
+  SourceHash: 094676f0c21ea31865b070554a8a8c13
+  FileHash: 97142bcec9870f012b134f303e54b48e
+  NativePackageItems:
+    []

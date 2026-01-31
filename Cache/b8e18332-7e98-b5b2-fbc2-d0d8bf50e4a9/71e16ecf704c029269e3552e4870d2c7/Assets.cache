@@ -1,0 +1,10 @@
+- !<AssetCache>
+  AssetFiles:
+    ea51d581-67c6-4b45-9d0d-56f948ef5a41: b8e18332-7e98-b5b2-fbc2-d0d8bf50e4a9/71e16ecf704c029269e3552e4870d2c7/Data/FiraSansExtraCondensed-Bold.ttf
+  Assets:
+    - !<Font/ea51d581-67c6-4b45-9d0d-56f948ef5a41>
+      PackagePath: ""
+  SourceHash: 71e16ecf704c029269e3552e4870d2c7
+  FileHash: 95574bbdb05f0ee6537de6c2c2603434
+  NativePackageItems:
+    []

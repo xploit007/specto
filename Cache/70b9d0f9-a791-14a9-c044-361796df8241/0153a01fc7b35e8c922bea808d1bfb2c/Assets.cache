@@ -1,0 +1,17 @@
+- !<AssetCache>
+  AssetFiles:
+    d6540d54-89dd-44b7-b7e0-9f9bcca88366: 70b9d0f9-a791-14a9-c044-361796df8241/0153a01fc7b35e8c922bea808d1bfb2c/Data/Background_Rectangle.mesh
+  Assets:
+    - !<FileMesh/d6540d54-89dd-44b7-b7e0-9f9bcca88366>
+      PackagePath: ""
+      Info: !<MeshInfo>
+        Triangles: 204
+        Vertices: 186
+        Blendshapes:
+          []
+        Joints: 0
+        AabbSize: {x: 78.811852, y: 7.424449, z: 168.754456}
+  SourceHash: 0153a01fc7b35e8c922bea808d1bfb2c
+  FileHash: 184d8258ff72f3fe7d63056abf4a59df
+  NativePackageItems:
+    []

@@ -1,0 +1,35 @@
+CollapsedEntities:
+  type: stringset
+  value:
+    size: 24
+    values:
+      - 0005641c-028d-4630-0000-000000014b56
+      - 00056e79-b066-62ca-0000-000000001406
+      - 04cd7a93-95cd-404d-b7f3-8ec8f8e2de74
+      - 0b128470-4431-4648-b76d-4a5c9d2b0393
+      - 0bdfdc15-2201-4f4c-b37a-55c698229e23
+      - 12536656-ff45-43aa-8a52-8e590087ca21
+      - 16cba3d4-1d24-4065-b17c-22b6543353c7
+      - 176757aa-e85d-47ad-b9be-8d649a8a2008
+      - 187a1c2b-cbcc-4e04-a84f-e6d76ca5712f
+      - 328eecf5-7648-4ad0-9541-d0238d7f9a31
+      - 34d67be6-1ab5-4af6-a3e1-238c253dea32
+      - 459ae40a-3872-48c3-9b0b-81376cfc7161
+      - 64b4644c-7ff8-492f-8591-0d310968a23d
+      - 83773617-a5ad-48a9-9318-d3d61ce4e07c
+      - 8dbbba67-41da-4e2f-b201-215001c1a877
+      - 9e75f5be-00d4-4c7b-bd15-fd5cbe6e2e53
+      - a353c07d-e2cf-48c0-91af-cd16779d0e70
+      - a4c839d0-988d-42f6-824b-af921b7ec012
+      - b130581b-6b0a-47df-aad1-d45c77563d94
+      - cfee8574-fe64-4cb9-82fa-01fa36f989eb
+      - d10960db-cd2b-4a3b-be32-6e5ad01168da
+      - d167ca59-3f8a-4501-b9d7-9ce2585d5a12
+      - ea120d07-a1c9-4584-9008-b9e87cd3bbe0
+      - f32bead9-b001-460e-943e-83dc1b86a6ff
+  options: 4
+PinnedEntities:
+  type: uuids
+  value:
+    size: 0
+  options: 4

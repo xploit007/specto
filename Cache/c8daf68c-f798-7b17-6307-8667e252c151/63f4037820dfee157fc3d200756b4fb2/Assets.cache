@@ -1,0 +1,10 @@
+- !<AssetCache>
+  AssetFiles:
+    39402038-86f8-48ba-b364-25962baf90ca: c8daf68c-f798-7b17-6307-8667e252c151/63f4037820dfee157fc3d200756b4fb2/Data/CabinCondensed-Bold.ttf
+  Assets:
+    - !<Font/39402038-86f8-48ba-b364-25962baf90ca>
+      PackagePath: ""
+  SourceHash: 63f4037820dfee157fc3d200756b4fb2
+  FileHash: 51a5a68bc279fc90ac0e420fb91ee006
+  NativePackageItems:
+    []

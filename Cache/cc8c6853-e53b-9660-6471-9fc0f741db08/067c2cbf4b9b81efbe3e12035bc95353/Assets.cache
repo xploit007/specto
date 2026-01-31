@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    54b15314-4ae2-466b-8de2-d0b12372bed6: cc8c6853-e53b-9660-6471-9fc0f741db08/067c2cbf4b9b81efbe3e12035bc95353/Data/fill.png
+  Assets:
+    - !<FileTexture/54b15314-4ae2-466b-8de2-d0b12372bed6>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1
+        Height: 1
+  SourceHash: 067c2cbf4b9b81efbe3e12035bc95353
+  FileHash: edb2a702d21b61f73bbdbdf1a89a1fa1
+  NativePackageItems:
+    []

@@ -1,0 +1,10 @@
+- !<AssetCache>
+  AssetFiles:
+    fc749315-75f6-4c27-82d6-bbd4fab8f448: 2fccc4a3-1a71-74e4-4064-b85d46f2a74c/cb9154c7c6a00bc592b2448c749764f8/Data/one_two_three_test.mp3
+  Assets:
+    - !<FileAudioTrack/fc749315-75f6-4c27-82d6-bbd4fab8f448>
+      PackagePath: ""
+  SourceHash: cb9154c7c6a00bc592b2448c749764f8
+  FileHash: 822413bd71e92aca66fa9efc87970799
+  NativePackageItems:
+    []

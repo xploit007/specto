@@ -1,0 +1,42 @@
+- !<AssetImportMetadata/2c9580da-bf2a-4a99-9803-0a93c8556a2f>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 0f9dd6b7-49a3-4d06-81ed-d0f6322c5786
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 0f9dd6b7-49a3-4d06-81ed-d0f6322c5786
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> aecd89fd-8bc8-4a0a-a8f3-2ae249db6cfc
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/aecd89fd-8bc8-4a0a-a8f3-2ae249db6cfc>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: d083a491-dfb1-4ec2-ad9d-fb8036bff306
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cameraTexture: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - cameraTexture: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}

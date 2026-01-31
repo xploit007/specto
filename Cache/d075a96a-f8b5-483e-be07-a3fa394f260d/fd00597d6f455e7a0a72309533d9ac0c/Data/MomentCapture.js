@@ -1,0 +1,165 @@
+/**
+ * Moment Capture Controller
+ * Handles the capture action and exports video clips
+ */
+
+var MomentCapture = {};
+var VideoCapture = require("VideoCapture.js");
+
+var BEFORE_SECONDS = 15;
+var AFTER_SECONDS = 15;
+var isRecording = false;
+var recordingStartTime = 0;
+var recordingTimer = 0;
+
+/**
+ * Initialize moment capture system
+ */
+function init(options) {
+    options = options || {};
+    BEFORE_SECONDS = options.beforeSeconds || 15;
+    AFTER_SECONDS = options.afterSeconds || 15;
+    
+    global.print("⚡ Moment Capture initialized (" + BEFORE_SECONDS + "s before, " + AFTER_SECONDS + "s after)");
+}
+
+/**
+ * Trigger moment capture
+ * This is called when user clicks capture button or says voice command
+ */
+function captureMoment() {
+    global.print("📸 MOMENT CAPTURED!");
+    
+    // Get frames from circular buffer
+    var frames = VideoCapture.getMomentFrames(BEFORE_SECONDS, AFTER_SECONDS);
+    
+    if (frames.length === 0) {
+        global.print("❌ Not enough frames captured yet");
+        return null;
+    }
+    
+    var momentData = {
+        timestamp: new Date().getTime(),
+        frameCount: frames.length,
+        duration: BEFORE_SECONDS + AFTER_SECONDS,
+        frames: frames,
+        startFrame: frames[0],
+        endFrame: frames[frames.length - 1],
+        metadata: {
+            device: "Spectacles",
+            sport: "Game",
+            quality: "1080p 30fps"
+        }
+    };
+    
+    global.print("✅ Captured " + frames.length + " frames (" + momentData.duration + " seconds)");
+    
+    return momentData;
+}
+
+/**
+ * Start recording session
+ */
+function startRecording() {
+    isRecording = true;
+    recordingStartTime = script.getDeltaTime ? script.getDeltaTime() : 0;
+    recordingTimer = 0;
+    VideoCapture.startCapture();
+    global.print("🎬 Recording session started");
+}
+
+/**
+ * Stop recording session
+ */
+function stopRecording() {
+    isRecording = false;
+    VideoCapture.stopCapture();
+    global.print("⏹ Recording session stopped");
+}
+
+/**
+ * Update recording state
+ */
+function update(dt) {
+    if (!isRecording) return;
+    
+    recordingTimer += dt;
+    
+    // Update status every second
+    if (recordingTimer >= 1.0) {
+        var status = VideoCapture.getStatus();
+        if (status) {
+            global.print("📊 Recording: " + status.frameCount + " frames, Buffer: " + status.bufferStats.utilization);
+        }
+        recordingTimer = 0;
+    }
+}
+
+/**
+ * Get recording status
+ */
+function getRecordingStatus() {
+    return {
+        isRecording: isRecording,
+        elapsedTime: script.getDeltaTime ? (script.getDeltaTime() - recordingStartTime) : 0,
+        captureStatus: VideoCapture.getStatus()
+    };
+}
+
+/**
+ * Export moment as video file
+ */
+function exportMoment(momentData, filename) {
+    if (!momentData) {
+        global.print("❌ No moment data to export");
+        return false;
+    }
+    
+    filename = filename || ("moment_" + momentData.timestamp + ".mp4");
+    
+    global.print("💾 Exporting moment to: " + filename);
+    global.print("   Frames: " + momentData.frameCount);
+    global.print("   Duration: " + momentData.duration + "s");
+    
+    // In a real implementation, this would:
+    // 1. Encode frames to video format
+    // 2. Write to file system
+    // 3. Return success/failure
+    
+    return true;
+}
+
+/**
+ * Share moment to social media
+ */
+function shareMoment(momentData, platform) {
+    platform = platform || "snapchat";
+    
+    global.print("📤 Sharing moment to " + platform);
+    global.print("   Duration: " + momentData.duration + "s");
+    global.print("   Frames: " + momentData.frameCount);
+    
+    // In real implementation, this would trigger share intent
+    return true;
+}
+
+/**
+ * Delete moment from buffer
+ */
+function deleteMoment(momentId) {
+    global.print("🗑 Deleting moment: " + momentId);
+    return true;
+}
+
+// Export module
+MomentCapture.init = init;
+MomentCapture.captureMoment = captureMoment;
+MomentCapture.startRecording = startRecording;
+MomentCapture.stopRecording = stopRecording;
+MomentCapture.update = update;
+MomentCapture.getRecordingStatus = getRecordingStatus;
+MomentCapture.exportMoment = exportMoment;
+MomentCapture.shareMoment = shareMoment;
+MomentCapture.deleteMoment = deleteMoment;
+
+module.exports = MomentCapture;

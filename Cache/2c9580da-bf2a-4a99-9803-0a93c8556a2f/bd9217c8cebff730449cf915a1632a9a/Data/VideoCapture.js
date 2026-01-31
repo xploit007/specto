@@ -1,0 +1,146 @@
+/**
+ * Video Capture Manager
+ * Captures frames from the device camera into circular buffer
+ */
+
+var VideoCapture = {};
+var CircularBuffer = require("CircularBuffer.js");
+
+var captureBuffer = null;
+var isCapturing = false;
+var frameCount = 0;
+var captureStartTime = 0;
+var targetFrameRate = 30; // 30 FPS for smooth video
+var frameInterval = 1.0 / targetFrameRate;
+var frameTimer = 0;
+
+/**
+ * Initialize video capture system
+ * For 30 seconds of video at 30fps: 30 * 30 = 900 frames
+ */
+function init(options) {
+    options = options || {};
+    var bufferCapacity = options.bufferCapacity || 900; // ~30 seconds at 30fps
+    
+    captureBuffer = CircularBuffer.create(bufferCapacity);
+    isCapturing = true;
+    frameCount = 0;
+    
+    global.print("📹 Video capture initialized - Buffer capacity: " + bufferCapacity + " frames");
+    
+    return captureBuffer;
+}
+
+/**
+ * Called each frame to capture video data
+ */
+function update(dt) {
+    if (!isCapturing || !captureBuffer) return;
+    
+    frameTimer += dt;
+    
+    // Only capture at target frame rate
+    if (frameTimer >= frameInterval) {
+        captureFrame();
+        frameTimer = 0;
+    }
+}
+
+/**
+ * Capture current frame to buffer
+ */
+function captureFrame() {
+    var now = script.getDeltaTime ? script.getDeltaTime() : (frameCount * frameInterval);
+    
+    var frame = {
+        timestamp: now,
+        frameNumber: frameCount,
+        data: {
+            // In a real implementation, this would contain actual frame data
+            // For now, we store metadata about the frame
+            width: 1920,
+            height: 1080,
+            format: "RGBA"
+        }
+    };
+    
+    captureBuffer.add(frame);
+    frameCount++;
+}
+
+/**
+ * Get frames for moment capture (before + after)
+ * Returns frames from: [currentTime - before] to [currentTime + after]
+ */
+function getMomentFrames(beforeSeconds, afterSeconds) {
+    if (!captureBuffer) return [];
+    
+    var currentTime = captureBuffer.endTime;
+    var startTime = currentTime - beforeSeconds;
+    var endTime = currentTime + afterSeconds;
+    
+    // For future frames, we'll get what we have
+    endTime = Math.min(endTime, captureBuffer.endTime);
+    
+    return captureBuffer.getFramesInRange(startTime, endTime);
+}
+
+/**
+ * Get current buffer status
+ */
+function getStatus() {
+    if (!captureBuffer) return null;
+    
+    var stats = captureBuffer.getStats();
+    return {
+        isCapturing: isCapturing,
+        frameCount: frameCount,
+        bufferStats: stats,
+        currentTime: captureBuffer.endTime
+    };
+}
+
+/**
+ * Start capturing
+ */
+function startCapture() {
+    isCapturing = true;
+    global.print("🔴 Recording started");
+}
+
+/**
+ * Stop capturing
+ */
+function stopCapture() {
+    isCapturing = false;
+    global.print("⏹ Recording stopped");
+}
+
+/**
+ * Clear buffer
+ */
+function clearBuffer() {
+    if (captureBuffer) {
+        captureBuffer.clear();
+        frameCount = 0;
+    }
+}
+
+/**
+ * Get the capture buffer
+ */
+function getBuffer() {
+    return captureBuffer;
+}
+
+// Export module
+VideoCapture.init = init;
+VideoCapture.update = update;
+VideoCapture.getMomentFrames = getMomentFrames;
+VideoCapture.getStatus = getStatus;
+VideoCapture.startCapture = startCapture;
+VideoCapture.stopCapture = stopCapture;
+VideoCapture.clearBuffer = clearBuffer;
+VideoCapture.getBuffer = getBuffer;
+
+module.exports = VideoCapture;

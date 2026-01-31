@@ -1,0 +1,10 @@
+- !<AssetCache>
+  AssetFiles:
+    d05926a9-abd3-40d0-886d-085ebed7af14: a9589160-4c0d-4ee3-860d-dc9bbf0ab663/ad06dae84aeacc339aef73edd24c34e4/Data/README.md
+  Assets:
+    - !<MarkdownAsset/d05926a9-abd3-40d0-886d-085ebed7af14>
+      PackagePath: ""
+  SourceHash: ad06dae84aeacc339aef73edd24c34e4
+  FileHash: 7f498d4624c30160d8984701d306aa99
+  NativePackageItems:
+    []

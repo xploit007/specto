@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    39314f38-8035-49a6-9115-7f57de09c0ba: 454d0750-04bc-27eb-35ca-df99784884ed/03a0346e230f2ba53aea47bfa7f0a8f7/Data/right.png
+  Assets:
+    - !<FileTexture/39314f38-8035-49a6-9115-7f57de09c0ba>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 72
+        Height: 96
+  SourceHash: 03a0346e230f2ba53aea47bfa7f0a8f7
+  FileHash: 48891c102c0521deccc0059dc2267eaf
+  NativePackageItems:
+    []

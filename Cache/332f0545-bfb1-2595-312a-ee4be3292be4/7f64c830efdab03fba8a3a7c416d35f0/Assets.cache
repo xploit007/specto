@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    54c85186-7f47-4c86-97e6-18f49c5f256c: 332f0545-bfb1-2595-312a-ee4be3292be4/7f64c830efdab03fba8a3a7c416d35f0/Data/top.png
+  Assets:
+    - !<FileTexture/54c85186-7f47-4c86-97e6-18f49c5f256c>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 106
+        Height: 71
+  SourceHash: 7f64c830efdab03fba8a3a7c416d35f0
+  FileHash: d0ffe8f7e0901167d4245183368827ee
+  NativePackageItems:
+    []

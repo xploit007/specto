@@ -1,0 +1,17 @@
+- !<AssetCache>
+  AssetFiles:
+    265a7201-8dbd-49de-9cee-e61f188663fa: 446507df-9f87-a8b3-7459-4db1453a4b9f/6b0130b81f9444e11769161566c2e65f/Data/Button_Normal.mesh
+  Assets:
+    - !<FileMesh/265a7201-8dbd-49de-9cee-e61f188663fa>
+      PackagePath: ""
+      Info: !<MeshInfo>
+        Triangles: 92
+        Vertices: 61
+        Blendshapes:
+          []
+        Joints: 0
+        AabbSize: {x: 28.610407, y: 13.368337, z: 28.610409}
+  SourceHash: 6b0130b81f9444e11769161566c2e65f
+  FileHash: 14e6f6c1b3c256b14d071664b0312f28
+  NativePackageItems:
+    []

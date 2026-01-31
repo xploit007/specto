@@ -1,0 +1,14 @@
+- !<AssetImportMetadata/d7cbd8ca-f2a3-489f-9ad3-4aaa5d677e30>
+  ImportedAssetIds:
+    Texture: !<reference> 7b1adb13-76b3-47ed-92cb-8fa1dc2c0a60
+  ImporterName: ProxyTextureImporter
+  PrimaryAsset: !<reference> 7b1adb13-76b3-47ed-92cb-8fa1dc2c0a60
+  PackageType: NotAPackage
+  PackagePolicy: CannotBeUnpacked
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings/bb8a98ba-c23e-40d7-ab3f-b16e45ab1642>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
