@@ -28,7 +28,6 @@
   Components:
     - !<own> 00000000-0000-0065-0000-000000000065
     - !<own> a49ce766-03ae-4f0a-bef8-81ab149529bc
-    - !<own> 42445e0e-b7b4-41ec-b510-7f18b79adb64
 - !<Camera/00000000-0000-0065-0000-000000000065>
   PrefabRemaps:
     []
@@ -642,22 +641,6 @@
     bottom: 0.000000
     right: 0.500000
     top: 0.500000
-- !<ScriptComponent/165cbc72-498d-46b0-ab05-8a6b382aaecc>
-  PrefabRemaps:
-    []
-  Name: VoiceMLCapture
-  Enabled: true
-  ScriptAsset: !<reference> a81d595a-a702-4ba6-820a-1bf3b7b5d792
-  ScriptInputsDefault:
-    debugText: true
-  ScriptTypesDefault:
-    {}
-  ScriptInputs:
-    "":
-      debugText: !<reference.Text> 00000000-0000-0000-0000-000000000000
-  ScriptTypes:
-    "":
-      {}
 - !<SceneObject/16cba3d4-1d24-4065-b17c-22b6543353c7>
   PrefabRemaps:
     []
@@ -858,7 +841,7 @@
   PrefabRemaps:
     []
   Name: "Keyword Detection Controller [EDIT ME]"
-  Enabled: false
+  Enabled: true
   Layers: 1
   LocalTransform: !<TransformEntity>
     Position: {x: 80.000000, y: -1.400000, z: 0.000000}
@@ -1089,22 +1072,6 @@
   Components:
     - !<own> 1cb41dc9-826b-4a4b-b49a-96c3172c923b
     - !<own> ae982a0a-b3b7-4beb-a788-96439061b667
-- !<ScriptComponent/42445e0e-b7b4-41ec-b510-7f18b79adb64>
-  PrefabRemaps:
-    []
-  Name: Untitled JavaScript 2
-  Enabled: true
-  ScriptAsset: !<reference> 04e27beb-658c-45d0-94f8-2e79e0942f92
-  ScriptInputsDefault:
-    {}
-  ScriptTypesDefault:
-    {}
-  ScriptInputs:
-    "":
-      {}
-  ScriptTypes:
-    "":
-      {}
 - !<SceneObject/459ae40a-3872-48c3-9b0b-81376cfc7161>
   PrefabRemaps:
     []
@@ -1569,7 +1536,6 @@
     - !<own> 08289972-fc32-4aa5-b4e7-b9b72d6f5f14
     - !<own> 6eab6a7a-48ad-4abe-a2ed-3cfcc1e81578
     - !<own> 40f33d93-734e-433a-b2da-730951b08642
-    - !<own> ea120d07-a1c9-4584-9008-b9e87cd3bbe0
   Components:
     - !<own> 475a6016-0b62-4a63-b0c6-89df1c012f77
     - !<own> fed2894b-a865-4ecd-9f39-4045d5db0cd1
@@ -2290,21 +2256,6 @@
   RotationAngle: 0
   Pivot: {x: 0.000000, y: 0.000000}
   ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
-- !<SceneObject/ea120d07-a1c9-4584-9008-b9e87cd3bbe0>
-  PrefabRemaps:
-    []
-  Name: VoiceMLCapture
-  Enabled: true
-  Layers: 1
-  LocalTransform: !<TransformEntity>
-    Position: {x: 120.000000, y: 0.000000, z: -40.000000}
-    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    HasSegmentScaleCompensation: false
-  Children:
-    []
-  Components:
-    - !<own> 165cbc72-498d-46b0-ab05-8a6b382aaecc
 - !<ScreenTransform/ebfde49b-8a22-486f-8b85-e4ffc83732fd>
   PrefabRemaps:
     []

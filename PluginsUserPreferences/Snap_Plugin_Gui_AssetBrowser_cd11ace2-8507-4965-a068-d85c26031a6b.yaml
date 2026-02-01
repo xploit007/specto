@@ -1,7 +1,7 @@
 CollapsedEntities:
   type: stringset
   value:
-    size: 119
+    size: 121
     values:
       - Audio Output - Record.lspkg
       - Audio Output - Record.lspkg/3D Loading Indicator Resources
@@ -115,8 +115,10 @@ CollapsedEntities:
       - Scripts/SportsUIManager.js
       - Scripts/VideoCapture.js
       - Scripts/VoiceHandler.js
-      - Scripts/VoiceMLCapture.js
+      - Scripts/VoiceHandler.js.bak
+      - Scripts/VoiceMLCapture.js.bak
       - Scripts/VoiceTrigger.js
+      - Scripts/VoiceTrigger.js.bak
       - Scripts/main.js
       - Untitled JavaScript 2.js
       - Untitled JavaScript 3.js

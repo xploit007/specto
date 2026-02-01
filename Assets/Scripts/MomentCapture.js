@@ -11,7 +11,7 @@
 var MomentCapture = {};
 var VideoCapture = require("VideoCapture.js");
 var UIManager = require("SportsUIManager.js");
-// CloudUpload removed - will add back later when S3 is configured
+var CloudUpload = require("CloudUpload.js");
 
 var BEFORE_SECONDS = 30;  // 30 seconds before trigger
 var AFTER_SECONDS = 30;   // 30 seconds after trigger
@@ -275,8 +275,8 @@ function exportMoment(momentData, filename) {
             global.print("   📁 Location: Spectacles internal storage (persistentStorageSystem)");
             global.print("   📁 File: " + filename);
 
-            // Upload to cloud for Gemini API processing
-            uploadToCloud(momentData);
+            // Notify cloud about new moment (using RemoteServiceHttpRequest)
+            notifyCloudUpload(momentData, filename);
 
             // For actual video encoding on Spectacles:
             // Would need to use Spectacles video encoding APIs
@@ -301,23 +301,50 @@ function exportMoment(momentData, filename) {
 }
 
 /**
- * Upload moment to cloud storage for Gemini API processing
+ * Notify cloud about new moment (using RemoteServiceHttpRequest which WORKS on Spectacles)
+ * This sends metadata to your endpoint - actual video will upload when Spectacles syncs to phone
  */
-function uploadToCloud(momentData) {
-    global.print("☁️  Attempting cloud upload...");
+function notifyCloudUpload(momentData, filename) {
+    global.print("☁️  Notifying cloud about new moment...");
 
-    CloudUpload.uploadMoment(
-        momentData,
-        function(response) {
-            global.print("✅ Cloud upload successful!");
-            global.print("   You can now process this video with Gemini API");
-        },
-        function(error) {
-            global.print("⚠️  Cloud upload failed: " + error);
-            global.print("   Video saved locally on Spectacles only");
-            global.print("   To upload: Configure CloudUpload.js with your endpoint");
-        }
-    );
+    // TODO: Configure this URL to your webhook/cloud function
+    var WEBHOOK_URL = "https://webhook.site/your-unique-id";  // Change this!
+
+    // Prepare notification data
+    var notification = {
+        timestamp: momentData.timestamp,
+        filename: filename,
+        frameCount: momentData.frameCount,
+        duration: momentData.duration,
+        device: "Spectacles",
+        status: "captured_on_device",
+        message: "Moment captured - will upload when synced to phone"
+    };
+
+    try {
+        // Use RemoteServiceHttpRequest (works on Spectacles!)
+        var request = RemoteServiceHttpRequest.create();
+        request.url = WEBHOOK_URL;
+        request.method = RemoteServiceHttpRequest.HttpRequestMethod.Post;
+
+        // Set JSON body
+        request.setHeader("Content-Type", "application/json");
+        request.body = JSON.stringify(notification);
+
+        // Send request
+        request.perform(function(response) {
+            if (response.statusCode === 200) {
+                global.print("✅ Cloud notified successfully!");
+                global.print("   Webhook received notification");
+            } else {
+                global.print("⚠️  Webhook returned status: " + response.statusCode);
+            }
+        });
+
+    } catch (e) {
+        global.print("⚠️  Notification failed (configure WEBHOOK_URL): " + e);
+        global.print("   Video is still saved locally on Spectacles");
+    }
 }
 
 /**

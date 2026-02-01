@@ -1,7 +1,7 @@
 CollapsedEntities:
   type: stringset
   value:
-    size: 24
+    size: 23
     values:
       - 0005641c-028d-4630-0000-000000014b56
       - 00056e79-b066-62ca-0000-000000001406
@@ -25,7 +25,6 @@ CollapsedEntities:
       - cfee8574-fe64-4cb9-82fa-01fa36f989eb
       - d10960db-cd2b-4a3b-be32-6e5ad01168da
       - d167ca59-3f8a-4501-b9d7-9ce2585d5a12
-      - ea120d07-a1c9-4584-9008-b9e87cd3bbe0
       - f32bead9-b001-460e-943e-83dc1b86a6ff
   options: 4
 PinnedEntities:

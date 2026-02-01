@@ -12,7 +12,6 @@ var CloudUpload = {};
 var S3_PRESIGNED_URL_ENDPOINT = "https://your-api.com/get-presigned-url";  // Your API that generates S3 presigned URLs
 var S3_BUCKET = "your-bucket-name";
 var S3_REGION = "us-east-1";
-var WEBHOOK_URL = "";  // Optional webhook
 
 /**
  * Upload moment data to cloud storage
@@ -191,11 +190,9 @@ function setWebhook(url) {
  */
 function getConfig() {
     return {
-        s3Endpoint: S3_PRESIGNED_URL_ENDPOINT,
-        s3Bucket: S3_BUCKET,
-        s3Region: S3_REGION,
+        uploadEndpoint: UPLOAD_ENDPOINT,
         webhookUrl: WEBHOOK_URL,
-        uploadsEnabled: S3_PRESIGNED_URL_ENDPOINT !== ""
+        uploadsEnabled: UPLOAD_ENDPOINT !== ""
     };
 }
 
